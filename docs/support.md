@@ -45,4 +45,4 @@ Strong Reminder depends on iOS support for AlarmKit and may not be available on 
 
 Harisen does not use accounts, ads, analytics, tracking, or a developer server.
 
-Read the privacy policy: [Harisen Privacy Policy](/privacy-policy/)
+Read the privacy policy: [Harisen Privacy Policy]({{ '/privacy-policy/' | relative_url }})
